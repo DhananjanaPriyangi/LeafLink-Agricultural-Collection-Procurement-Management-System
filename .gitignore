@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+backend/config/db.php
+.env
+*.log
+*.tmp
